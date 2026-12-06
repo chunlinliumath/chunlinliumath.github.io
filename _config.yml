@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Complete disorder is impossible"
+title                    : "Mathematics must move forward"
 title_separator          : "-"
 name                     : &name "Chunlin Liu"
 description              : &description "Chunlin Liu does research in topological dynamics and ergodic theory."
