@@ -8,7 +8,50 @@ Welcome to my academic homepage!
 
 
 
-I am currently a Postdoctoral Fellow at <a href="https://www.dlut.edu.cn/">Dalian University of Technology</a>, where I work with Prof. <a href="https://faculty.dlut.edu.cn/liuzhenxin/">Zhenxin Liu</a>. Since November 2026, I have also been a Visiting Researcher in the Department of Mathematics at <a href="https://www.imperial.ac.uk/">Imperial College London</a>, where I work with Prof. <a href="https://profiles.imperial.ac.uk/m.rasmussen">Martin Rasmussen</a>. From November 2024 to September 2026, I was an Assistant Professor at the <a href="https://www.impan.pl/">Institute of Mathematics, Polish Academy of Sciences</a>, where I worked with Prof. <a href="https://www.impan.pl/~gutman/">Yonatan Gutman</a>. I still have a little corner of the IM PAN website: my <a href="https://sites.google.com/impan.pl/dynamical-systems/former-members/chunlin-liu?authuser=0">profile as a former member of the Dynamical Systems group</a>. I received my Ph.D. in Mathematics from the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> in 2024 under the supervision of Prof. <a href="https://faculty.ustc.edu.cn/huangwen1/zh_CN/index/994143/list/index.htm">Wen Huang</a>. During my doctoral studies, I was a Visiting Ph.D. Student at <a href="https://www.durham.ac.uk/">Durham University</a> from March 2023 to March 2024, where I worked with Prof. <a href="https://www.durham.ac.uk/staff/huaizhong-zhao/">Huaizhong Zhao</a> and Prof. <a href="https://www.durham.ac.uk/staff/chunrong-feng/">Chunrong Feng</a>.
+<p>
+I currently wear two academic hats. I am a Postdoctoral Fellow at 
+<a href="https://www.dlut.edu.cn/">Dalian University of Technology</a>, 
+where I work with Prof. 
+<a href="https://faculty.dlut.edu.cn/liuzhenxin/">Zhenxin Liu</a>. 
+Since November 2026, I have also been a Visiting Researcher in the 
+Department of Mathematics at 
+<a href="https://www.imperial.ac.uk/">Imperial College London</a>, 
+where I work with Prof. 
+<a href="https://profiles.imperial.ac.uk/m.rasmussen">Martin Rasmussen</a>.
+</p>
+
+<p>
+If you are looking for an excuse to practise your Chinese, 
+I also have a 
+<a href="https://faculty.dlut.edu.cn/liuchunlin/zh_CN/index.htm">Chinese-language homepage at DUT</a>.
+</p>
+
+<p>
+From November 2024 to September 2026, I was an Assistant Professor at the 
+<a href="https://www.impan.pl/">Institute of Mathematics, Polish Academy of Sciences</a>, 
+where I worked with Prof. 
+<a href="https://www.impan.pl/~gutman/">Yonatan Gutman</a>. 
+Although I have moved on, I still occupy a little corner of the IM PAN website: 
+my <a href="https://sites.google.com/impan.pl/dynamical-systems/former-members/chunlin-liu?authuser=0">profile as a former member of the Dynamical Systems group</a>.
+</p>
+
+<p>
+I received my Ph.D. in Mathematics from the 
+<a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> 
+in 2024 under the supervision of Prof. 
+<a href="https://faculty.ustc.edu.cn/huangwen1/zh_CN/index/994143/list/index.htm">Wen Huang</a>.
+</p>
+
+<p>
+The UK seems to be a recurring theme in my academic life. 
+During my doctoral studies, I spent a year (March 2023 to March 2024) 
+as a Visiting Ph.D. Student at 
+<a href="https://www.durham.ac.uk/">Durham University</a>, 
+where I worked with Prof. 
+<a href="https://www.durham.ac.uk/staff/huaizhong-zhao/">Huaizhong Zhao</a> 
+and Prof. 
+<a href="https://www.durham.ac.uk/staff/chunrong-feng/">Chunrong Feng</a>.
+</p>
 
 
 
