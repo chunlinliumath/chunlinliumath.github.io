@@ -9,7 +9,7 @@ Welcome to my academic homepage!
 
 
 <p>
-I currently wear two academic hats. I am a Postdoctoral Fellow at 
+I am currently a Postdoctoral Fellow at 
 <a href="https://www.dlut.edu.cn/">Dalian University of Technology</a>, 
 where I work with Prof. 
 <a href="https://faculty.dlut.edu.cn/liuzhenxin/">Zhenxin Liu</a>. 
@@ -18,9 +18,6 @@ Department of Mathematics at
 <a href="https://www.imperial.ac.uk/">Imperial College London</a>, 
 where I work with Prof. 
 <a href="https://profiles.imperial.ac.uk/m.rasmussen">Martin Rasmussen</a>.
-</p>
-
-<p>
 If you are looking for an excuse to practise your Chinese, 
 I also have a 
 <a href="https://faculty.dlut.edu.cn/liuchunlin/zh_CN/index.htm">Chinese-language homepage at DUT</a>.
@@ -31,7 +28,7 @@ From November 2024 to September 2026, I was an Assistant Professor at the
 <a href="https://www.impan.pl/">Institute of Mathematics, Polish Academy of Sciences</a>, 
 where I worked with Prof. 
 <a href="https://www.impan.pl/~gutman/">Yonatan Gutman</a>. 
-Although I have moved on, I still occupy a little corner of the IM PAN website: 
+Although I have moved on, I still have a little corner of the IM PAN website: 
 my <a href="https://sites.google.com/impan.pl/dynamical-systems/former-members/chunlin-liu?authuser=0">profile as a former member of the Dynamical Systems group</a>.
 </p>
 
@@ -58,9 +55,10 @@ and Prof.
 My research interests lie primarily in topological dynamics and ergodic theory, with particular emphasis on dynamical complexity, group actions, mean dimension, local entropy theory, and structural properties of dynamical systems. I am also interested in connections with probability theory, operator algebras, random dynamical systems.
 
 
-My work has appeared in journals such as *Advances in Mathematics*, *Annals of Applied Probability*, *Ergodic Theory and Dynamical Systems*, *Nonlinearity* and the *Journal of Differential Equations*.
+**Contact:** Mathematics is generally more fun when there is someone 
+to talk to, especially when neither of us knows the answer. 
+Questions, discussions, and collaborations are always welcome!
 
-Contact:
 <a href="mailto:chunlinliu@mail.ustc.edu.cn">chunlinliu@mail.ustc.edu.cn</a>
 /
 <a href="mailto:chunlin.liu.math@gmail.com">chunlin.liu.math@gmail.com</a>
